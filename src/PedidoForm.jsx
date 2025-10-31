@@ -5,8 +5,8 @@ const PedidoForm = ({ onPedidoAgregado }) => {
     const [pedido, setPedido] = useState('');
 
     const enviarPedido = async () => {
-        //const response = await fetch('https://20251-calculadora-back.vercel.app/api/ventas', {
-        const response = await fetch('http://localhost:5000/api/ventas', {
+        const response = await fetch('https://pedidos-back-xi.vercel.app/api/ventas', {
+        //const response = await fetch('http://localhost:5000/api/ventas', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ nombre, pedido }),

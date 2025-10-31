@@ -4,8 +4,8 @@ const PedidoTabla = () => {
     const [pedidos, setPedidos] = useState([]);
 
     const cargarPedidos = async () => {
-        //const response = await fetch('https://20251-calculadora-back.vercel.app/api/ventas');
-        const response = await fetch('http://localhost:5000/api/ventas');
+        const response = await fetch('https://pedidos-back-xi.vercel.app/api/ventas');
+        //const response = await fetch('http://localhost:5000/api/ventas');
         const data = await response.json();
         setPedidos(data);
     };
